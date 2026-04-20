@@ -945,18 +945,90 @@ a { color: inherit; text-decoration: none; }
   .tiers { grid-template-columns: repeat(2, 1fr); }
   .tier-featured { transform: none; }
   .donate-grid { grid-template-columns: 1fr; }
-  .section { padding: 64px 0; }
-  .hero { padding: 56px 0; }
-  .hero-meta { gap: 24px; }
+  .section { padding: 56px 0; }
+  .section-champ-wall { padding: 48px 0; }
+  .hero { padding: 48px 0; }
+  .hero-meta { gap: 20px; padding-top: 24px; }
   .championship-card { grid-template-columns: 1fr; gap: 20px; padding: 20px; }
   .championship-img { max-height: 320px; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+  .footer-inner { justify-content: center; text-align: center; }
+  .section-title { font-size: clamp(1.5rem, 5vw, 2rem); }
+  .section-sub { font-size: 1rem; margin-bottom: 28px; }
 }
+
 @media (max-width: 520px) {
-  .coaches-grid { grid-template-columns: 1fr; }
-  .tiers { grid-template-columns: 1fr; }
-  .stats { grid-template-columns: 1fr 1fr; }
-  .hero-logo { width: 140px; height: 140px; }
-  .hero-cta { flex-direction: column; }
+  .container { padding: 0 18px; }
+  .brand-text { font-size: 0.95rem; }
+  .nav { padding: 10px 18px; }
+  .brand-logo { width: 32px; height: 32px; }
+
+  .hero { padding: 40px 0 48px; }
+  .hero-logo { width: 120px; height: 120px; margin-bottom: 18px; }
+  .hero-title { margin-bottom: 14px; }
+  .hero-sub { margin-bottom: 24px; }
+  .hero-cta { flex-direction: column; margin-bottom: 32px; }
   .hero-cta .btn { width: 100%; }
+  .hero-meta { gap: 18px; }
+  .meta-value { font-size: 0.95rem; }
+
+  .thermo-section { padding: 40px 0 48px; }
+  .thermo-title { font-size: 1.75rem; margin-bottom: 14px; }
+  .thermo-amount #raised { font-size: 2.5rem; }
+  .thermo-of { font-size: 0.95rem; }
+  .thermo-tube { height: 260px; width: 36px; }
+  .thermo-ticks { height: 260px; margin-bottom: 110px; }
+  .thermo-bulb { width: 84px; height: 84px; }
+  .thermo-note { font-size: 0.9rem; margin-bottom: 20px; }
+
+  .section-championship { padding: 40px 0; }
+  .championship-card { padding: 16px; }
+  .championship-title { font-size: 1.35rem; }
+
+  .cw-title { font-size: 1.5rem; margin-bottom: 20px; }
+  .cw-stats { gap: 16px; padding: 16px 0; }
+  .cw-num { font-size: 1.75rem; }
+  .cw-lbl { font-size: 0.7rem; }
+  .cw-year { padding: 12px 14px; }
+  .cw-year-head h3 { font-size: 1.05rem; }
+  .cw-year-note { font-size: 0.7rem; }
+  .cw-event { font-size: 0.78rem; padding: 4px 9px; }
+  .cw-legend { gap: 14px; font-size: 0.78rem; }
+  .cw-cap-event { font-size: 0.85rem; }
+
+  .ig-card { padding: 20px; gap: 16px; }
+  .ig-icon { width: 56px; height: 56px; }
+  .ig-title { font-size: 1.1rem; }
+  .ig-text p { font-size: 0.88rem; }
+
+  .coaches-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .coach-card { padding: 20px 10px; }
+  .coach-avatar { width: 56px; height: 56px; font-size: 1.2rem; }
+  .coach-name { font-size: 0.95rem; }
+  .coach-role { font-size: 0.75rem; }
+
+  .tiers { grid-template-columns: 1fr; }
+  .tier { padding: 24px 20px; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .stat { padding: 20px 12px; }
+  .stat-num { font-size: 1.8rem; }
+
+  .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 260px; gap: 8px; }
+  .gallery-item.gallery-tall { grid-row: span 1; }
+
+  .donate-card { padding: 24px 18px; }
+  .donate-detail { font-size: 1.05rem; }
+  .qr-wrap { width: 180px; height: 180px; padding: 10px; }
+
+  .footer-inner { flex-direction: column; gap: 14px; }
+  .footer-ig { font-size: 0.8rem; padding: 6px 12px; }
+}
+
+@media (max-width: 380px) {
+  .brand-text { display: none; }
+  .hero-title { font-size: 2rem; }
+  .cw-title { font-size: 1.3rem; }
+  .thermo-tube { height: 220px; }
+  .thermo-ticks { height: 220px; margin-bottom: 108px; }
+  .qr-wrap { width: 160px; height: 160px; }
 }
